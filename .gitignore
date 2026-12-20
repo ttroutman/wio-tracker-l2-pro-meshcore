@@ -1,0 +1,11 @@
+# local, device-specific or large: never commit
+config.env
+.venv/
+build/
+src/
+sdcard/
+backup/
+firmware/
+*.bin
+.DS_Store
+__pycache__/

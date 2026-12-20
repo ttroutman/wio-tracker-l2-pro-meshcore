@@ -1,0 +1,8 @@
+{
+  "_comment": "Bounding boxes for the offline map set: [name, lon_min, lat_min, lon_max, lat_max, zoom_min, zoom_max]. The device UI offers zoom 5-17; USGS topo has tiles up to 16 and covers the US only.",
+  "areas": [
+    ["texas_region",        -106.70, 25.80, -93.50, 36.60,  5,  8],
+    ["central_texas",        -99.50, 29.00, -96.00, 31.50,  9, 13],
+    ["austin_metro",         -98.15, 30.00, -97.35, 30.70, 12, 16]
+  ]
+}
